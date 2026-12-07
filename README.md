@@ -45,14 +45,15 @@
 
 <a href="https://github.com/CodeByHaamza/CodeByHaamza/issues/new?title=arrow%3A%20pierce%20me&amp;body=Just%20press%20%2A%2ACreate%2A%2A%20%28or%20%2A%2ASubmit%20new%20issue%2A%2A%29.%0A%0AA%20GitHub%20Action%20shoots%20the%20Stand%20Arrow%20at%20you%20and%20replies%20here%20within%20a%20minute%20or%20two%20with%20the%20Stand%20you%20awakened.%20One%20arrow%20per%20visitor%20per%20day."><img src="assets/gen/arrow-button.svg" width="460" alt="Get pierced by the Stand Arrow: opens an issue, a GitHub Action replies with your Stand"></a>
 
-<sub><b>11</b> arrows shot · <b>4</b> Stand users · <b>11/165</b> Stands awakened · one arrow per visitor per day</sub>
+<sub><b>12</b> arrows shot · <b>4</b> Stand users · <b>12/165</b> Stands awakened · one arrow per visitor per day</sub>
 
 </div>
 
-<img src="assets/stands/cards/ebony-devil.svg" width="100%" alt="Latest awakening: @CodeByHaamza got Ebony Devil">
+<img src="assets/stands/cards/khnum.svg" width="100%" alt="Latest awakening: @CodeByHaamza got Khnum">
 
 | Stand user | Stand | Part | Date |
 |:--|:--|:-:|:--|
+| [@CodeByHaamza](https://github.com/CodeByHaamza) | Khnum | 3 | 2026-12-07 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Ebony Devil | 3 | 2026-12-06 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Tomb of the Boom 1 2 3 | 7 | 2026-12-02 |
 | [@shalee-pnt](https://github.com/shalee-pnt) | Stray Cat | 4 | 2026-12-01 |
@@ -62,7 +63,6 @@
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Scary Monsters | 7 | 2026-11-23 |
 | [@shalee-pnt](https://github.com/shalee-pnt) | King Crimson | 5 | 2026-11-23 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Gold Experience → Gold Experience Requiem | 5 | 2026-11-18 |
-| [@lennymgrd](https://github.com/lennymgrd) | Kiss | 6 | 2026-11-17 |
 <!-- stand-arrow end -->
 
 <!-- anime-favorites start -->
