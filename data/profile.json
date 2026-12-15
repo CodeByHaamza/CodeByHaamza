@@ -6,6 +6,11 @@
     "tagline": "CS student  ·  ships a project every two weeks  ·  ROM hacker",
     "links": [
       {
+        "label": "portfolio",
+        "url": "https://codebyhaamza.github.io",
+        "icon": null
+      },
+      {
         "label": "personadle.net",
         "url": "https://personadle.net",
         "icon": null
