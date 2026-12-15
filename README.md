@@ -11,7 +11,7 @@
 
 <img src="assets/gen/setup.svg" width="100%" alt="My setup: my PC and my home server">
 
-<img src="assets/gen/stack.svg" width="100%" alt="Stack: languages: typescript, python, php, javascript, java, c, bash / web: react, three.js, vite, node, nestjs, pwa / data: mariadb, mysql, mongodb, pandas, numpy / infra: docker, compose, github actions, apache, cloudflare, ubuntu / quality: vitest, playwright, pytest, ruff, eslint, prettier / rabbit holes: mediapipe, onnxruntime-web, pygame-ce, psp eboot">
+<img src="assets/gen/stack.svg" width="100%" alt="Stack: languages: typescript, python, php, javascript, java, c, bash / web: react, next.js, three.js, vite, node, nestjs, pwa / data: mariadb, postgresql, mysql, mongodb, pandas, numpy / infra: docker, compose, github actions, apache, cloudflare, ubuntu / quality: vitest, playwright, pytest, ruff, eslint, prettier / rabbit holes: mediapipe, onnxruntime-web, pygame-ce, psp eboot">
 
 <img src="assets/gen/grades.svg" width="100%" alt="My GitHub year graded from A to E: trophies in console mode, a Stand card 「HELLO WORLD」 in manga mode">
 
@@ -22,8 +22,12 @@
 <a href="https://github.com/CodeByHaamza/kagami"><img src="assets/gen/project-kagami.svg" width="100%" alt="kagami: anime hand-signs recognised by your webcam"></a>
 <a href="https://github.com/CodeByHaamza/jojo-arena"><img src="assets/gen/project-jojo-arena.svg" width="100%" alt="jojo-arena: 1v1 top-down pixel arena fighter"></a>
 <a href="https://github.com/CodeByHaamza/p2is-relecture"><img src="assets/gen/project-p2is-relecture.svg" width="100%" alt="p2is-relecture: proofreading webapp for the Persona 2 translation"></a>
+<a href="https://github.com/Shazanny/tecoutes-ca"><img src="assets/gen/project-tecoutes-ca.svg" width="100%" alt="tecoutes-ca: blind test from friends&#x27; real playlists"></a>
 <a href="https://github.com/ViscoCrowd/ViscoCrowd-simulation"><img src="assets/gen/project-viscocrowd.svg" width="100%" alt="ViscoCrowd: particle simulation of a panicking pool evacuation"></a>
-<a href="https://github.com/damien-ledain/five_nights_at_fabron"><img src="assets/gen/project-five-nights-at-fabron.svg" width="100%" alt="five_nights_at_fabron: point-and-click horror survival game"></a>
+<a href="https://github.com/CodeByHaamza/five-nights-at-fabron"><img src="assets/gen/project-five-nights-at-fabron.svg" width="100%" alt="five-nights-at-fabron: point-and-click horror survival game"></a>
+<a href="https://github.com/Scubatana/scubanion"><img src="assets/gen/project-scubanion.svg" width="100%" alt="Scubanion: connected Tamagotchi: steps, BLE &amp; NFC"></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/stats-dark.svg"><img src="assets/gen/stats-light.svg" width="100%" alt="My GitHub stats for the last twelve months: rank, totals, streaks and languages"></picture>
 
 <h3 align="center">Favourite games</h3>
 
@@ -35,8 +39,6 @@
 <a href="https://store.steampowered.com/app/2358720/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/header.jpg" width="32%" alt="Black Myth: Wukong"></a>
 <a href="https://store.steampowered.com/app/1091500/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg" width="32%" alt="Cyberpunk 2077"></a>
 </p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/stats-dark.svg"><img src="assets/gen/stats-light.svg" width="100%" alt="My GitHub stats for the last twelve months: rank, totals, streaks and languages"></picture>
 
 <h3 align="center">Stand Arrow</h3>
 

@@ -347,7 +347,8 @@ def trophies(cfg: dict, st: dict, H: float) -> tuple:
 
 TECH = {"Grimoire du Cœur": "github", "Persona_GRUB_Themes": "python", "personadle": "php",
         "kagami": "mediapipe", "jojo-arena": "python", "p2is-relecture": "javascript",
-        "ViscoCrowd": "numpy", "five_nights_at_fabron": "openjdk"}
+        "tecoutes-ca": "react", "ViscoCrowd": "numpy", "five-nights-at-fabron": "openjdk",
+        "Scubanion": "php"}
 TILE = ["#ff4d6d", "#4dabff", "#ffb84d", "#7c5cff", "#2fd3a7", "#ff7a3d", "#9aa3ad", "#c86bff"]
 
 

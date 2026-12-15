@@ -113,15 +113,15 @@
         ],
         [
           "runs",
-          "backups · PersonaDLE Discord bot"
+          "22 containers · 45 Discord personas"
         ],
         [
-          "",
-          "game servers · scrapers"
+          "monitoring",
+          "Prometheus · Grafana · Uptime Kuma"
         ],
         [
           "stack",
-          "docker compose, all of it"
+          "Docker Compose · GPG/rclone backups"
         ]
       ]
     }
@@ -168,6 +168,10 @@
           "react"
         ],
         [
+          "next.js",
+          null
+        ],
+        [
           "three.js",
           "threedotjs"
         ],
@@ -195,6 +199,10 @@
         [
           "mariadb",
           "mariadb"
+        ],
+        [
+          "postgresql",
+          null
         ],
         [
           "mysql",
@@ -343,6 +351,14 @@
       "stars": 2,
       "desc": "proofreading webapp for the Persona 2 translation",
       "meta": "vanilla js · static site · Discord-sourced suggestions"
+    },
+    {
+      "name": "tecoutes-ca",
+      "kind": "org",
+      "url": "https://github.com/Shazanny/tecoutes-ca",
+      "stars": 0,
+      "desc": "blind test from friends' real playlists",
+      "meta": "next.js 16 · react 19 · typescript strict · deezer"
     }
   ],
   "uni": [
@@ -351,17 +367,24 @@
       "kind": "org",
       "url": "https://github.com/ViscoCrowd/ViscoCrowd-simulation",
       "desc": "particle simulation of a panicking pool evacuation",
-      "meta": "python · R5.12 mathematical modelling, BUT 3"
+      "meta": "python · R5.12 modelling · 1 280+ tests · CI"
     },
     {
-      "name": "five_nights_at_fabron",
+      "name": "five-nights-at-fabron",
       "kind": "repo",
-      "url": "https://github.com/damien-ledain/five_nights_at_fabron",
+      "url": "https://github.com/CodeByHaamza/five-nights-at-fabron",
       "desc": "point-and-click horror survival game",
-      "meta": "spring boot · vanilla js · strict client-server · IUT R401"
+      "meta": "spring boot 3.2 · jwt · docker · CI/CD · IUT R401"
+    },
+    {
+      "name": "Scubanion",
+      "kind": "org",
+      "url": "https://github.com/Scubatana/scubanion",
+      "desc": "connected Tamagotchi: steps, BLE & NFC",
+      "meta": "nuxt 4 · typescript · laravel · esp32/mqtt · grafana"
     }
   ],
-  "private_note": "suivi-muscu · P1-FR · P5RS mod · personadle-discord",
+  "private_note": "maison (22-container homelab, 2 450+ tests) · suivi-muscu · P1-FR",
   "funfacts": [
     "We picked every part ourselves, saved up for 8 years, then built the",
     "whole thing by hand, piece by piece. The assembly took an afternoon.",
