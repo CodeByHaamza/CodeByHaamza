@@ -334,6 +334,14 @@
       "meta": "vanilla js · php · mariadb · docker  →  personadle.net"
     },
     {
+      "name": "case-39",
+      "kind": "repo",
+      "url": "https://github.com/CodeByHaamza/case-39",
+      "stars": 0,
+      "desc": "film noir detective game, 1934: three cases, six languages",
+      "meta": "next.js 16 · react 19 · python · neo4j · 2,000+ tests"
+    },
+    {
       "name": "kagami",
       "kind": "repo",
       "url": "https://github.com/CodeByHaamza/kagami",
