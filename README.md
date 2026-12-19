@@ -19,6 +19,7 @@
 <a href="https://github.com/Grimoire-du-Coeur"><img src="assets/gen/project-grimoire-du-coeur.svg" width="100%" alt="Grimoire du Cœur: French Persona / SMT / Atlus community — I run it"></a>
 <a href="https://github.com/CodeByHaamza/Persona_GRUB_Themes"><img src="assets/gen/project-persona-grub-themes.svg" width="100%" alt="Persona_GRUB_Themes: 70+ bootloader themes for Persona fans"></a>
 <a href="https://github.com/CodeByHaamza/personadle"><img src="assets/gen/project-personadle.svg" width="100%" alt="personadle: daily Persona guessing game, 6 modes"></a>
+<a href="https://github.com/CodeByHaamza/case-39"><img src="assets/gen/project-case-39.svg" width="100%" alt="case-39: film noir detective game, 1934: three cases, six languages"></a>
 <a href="https://github.com/CodeByHaamza/kagami"><img src="assets/gen/project-kagami.svg" width="100%" alt="kagami: anime hand-signs recognised by your webcam"></a>
 <a href="https://github.com/CodeByHaamza/jojo-arena"><img src="assets/gen/project-jojo-arena.svg" width="100%" alt="jojo-arena: 1v1 top-down pixel arena fighter"></a>
 <a href="https://github.com/CodeByHaamza/p2is-relecture"><img src="assets/gen/project-p2is-relecture.svg" width="100%" alt="p2is-relecture: proofreading webapp for the Persona 2 translation"></a>
