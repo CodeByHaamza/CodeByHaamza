@@ -243,7 +243,7 @@ def readme_block(log: list[dict] | None = None) -> str:
             out += [f'<img src="assets/stands/cards/{s["id"]}.svg" width="100%" '
                     f'alt="Latest awakening: @{html.escape(last["user"])} got {html.escape(" → ".join(x["name"] for x in s["stages"]))}">', ""]
         out += ["| Stand user | Stand | Part | Date |", "|:--|:--|:-:|:--|"]
-        for r in reversed(log[-10:]):
+        for r in reversed(log[-3:]):
             s = stands.get(r["stand"])
             if s:
                 out.append(f"| [@{r['user']}](https://github.com/{r['user']}) | {' → '.join(x['name'] for x in s['stages'])} "

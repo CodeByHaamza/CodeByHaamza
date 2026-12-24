@@ -125,7 +125,7 @@ def hero(cfg: dict, H: float) -> tuple:
     b.append('<g class="slam">' + D.text("HAMZA", 304, 246, 118, INK, "#fff", 14, anchor="middle", skew=-12) + "</g>")
     b.append(f'<g transform="rotate(-3 300 300)"><rect x="150" y="276" width="300" height="34" fill="{INK}"/>'
              + A.text("THE STUDENT WHO SHIPS", 300, 302, 22, "#fff", anchor="middle", track=3) + "</g>")
-    b.append(caption_box(36, 34, 210, ["Third-year CS student.", "Work-study. France."], 12.5))
+    b.append(caption_box(36, 34, 210, ["Full-stack TypeScript dev.", "Work-study. France."], 12.5))
     b.append(menacing(D, 500, 120, 44, 4, 0))
     b.append(menacing(D, 70, 352, 34, 3, .4, rot=-14))
     b.append("</g>")

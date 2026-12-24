@@ -232,20 +232,18 @@ GQL = """
 query {
   user(login: "%s") {
     login
-    followers { totalCount }
     contributionsCollection {
       totalCommitContributions restrictedContributionsCount
-      totalPullRequestContributions totalIssueContributions
+      totalPullRequestContributions
       totalPullRequestReviewContributions
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
       }
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
-      totalCount
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       nodes {
-        name stargazerCount isPrivate updatedAt
+        name
         languages(first: 12, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name } }
         }
@@ -256,13 +254,46 @@ query {
 """
 
 
-def fetch(login: str) -> None:
+def _rest(path: str):
+    r = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8")
+    if r.returncode:
+        raise RuntimeError(r.stderr.strip()[:200])
+    return json.loads(r.stdout)
+
+
+def fetch_projects(cfg: dict, old: dict) -> dict:
+    """Étoiles, dernier push ou nombre de dépôts de chaque projet, d'après son URL GitHub.
+
+    Si un appel échoue, on garde les valeurs de la veille : le profil n'a pas à tomber pour ça.
+    """
+    out = {}
+    for pr in cfg["projects"]:
+        path = pr["url"].split("github.com/")[1].strip("/")
+        try:
+            if "/" in path:
+                r = _rest(f"repos/{path}")
+                out[pr["name"]] = {"stars": r["stargazers_count"], "pushed": r["pushed_at"][:10]}
+            else:
+                rs = _rest(f"orgs/{path}/repos?type=public&per_page=100")
+                out[pr["name"]] = {"stars": sum(r["stargazers_count"] for r in rs), "repos": len(rs)}
+        except RuntimeError as e:
+            print(f"{path} : {e} (valeurs précédentes gardées)")
+            if pr["name"] in old:
+                out[pr["name"]] = old[pr["name"]]
+    return out
+
+
+def fetch(cfg: dict, login: str) -> None:
     DATA.mkdir(exist_ok=True)
+    f = DATA / "gh-raw.json"
+    old = json.loads(f.read_text(encoding="utf-8")).get("projects", {}) if f.exists() else {}
     r = subprocess.run(["gh", "api", "graphql", "-f", f"query={GQL % login}"],
                        capture_output=True, text=True, encoding="utf-8")
     if r.returncode:
         raise SystemExit(f"gh a echoue : {r.stderr[:400]}")
-    (DATA / "gh-raw.json").write_text(r.stdout, encoding="utf-8")
+    raw = json.loads(r.stdout)
+    raw["projects"] = fetch_projects(cfg, old)
+    f.write_text(json.dumps(raw, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def load_cfg() -> dict:
@@ -273,63 +304,23 @@ def load_gh() -> dict:
     f = DATA / "gh-raw.json"
     if not f.exists():
         raise SystemExit("data/gh-raw.json absent — lance avec --fetch")
-    return json.loads(f.read_text(encoding="utf-8"))["data"]["user"]
+    return json.loads(f.read_text(encoding="utf-8"))
 
 
-def rank_score(commits: int, prs: int, issues: int, reviews: int, stars: int, followers: int) -> float:
-    """Score entre 0 et 1, même esprit que github-readme-stats : une moyenne pondérée de percentiles."""
-    def pct(v, med):
-        return 1.0 / (1.0 + (med / max(v, 1)) ** 0.5)
-    return (pct(commits, 250) * .30 + pct(prs, 50) * .20 + pct(issues, 25) * .10
-            + pct(reviews, 20) * .10 + pct(stars, 50) * .20 + pct(followers, 25) * .10)
+def live_projects(cfg: dict, gh: dict) -> None:
+    """Pose sur chaque projet ses chiffres du jour, et remplit {repos} dans sa ligne de détails."""
+    for pr in cfg["projects"]:
+        pr.update(gh.get("projects", {}).get(pr["name"], {}))
+        pr["meta"] = pr["meta"].replace("{repos}", str(pr.get("repos", "")))
 
 
-def rank(commits: int, prs: int, issues: int, reviews: int, stars: int, followers: int) -> str:
-    """Rang lettre tiré du score (pas une note absolue)."""
-    s = rank_score(commits, prs, issues, reviews, stars, followers)
-    for lim, name in ((.92, "S"), (.82, "A+"), (.70, "A"), (.58, "B+"), (.45, "B"), (.30, "C+")):
-        if s >= lim:
-            return name
-    return "C"
-
-
-def streak_ranges(weeks: list[dict]) -> dict:
-    """Dates de début et de fin de la série en cours et de la plus longue."""
-    days = [d for wk in weeks for d in wk["contributionDays"]]
-    best, best_rng, start = 0, (None, None), None
-    for i, d in enumerate(days):
-        if d["contributionCount"] > 0:
-            start = start if start is not None else i
-            if i - start + 1 > best:
-                best, best_rng = i - start + 1, (days[start]["date"], d["date"])
-        else:
-            start = None
-    end = len(days) - 1
-    if days and days[end]["contributionCount"] == 0:  # aujourd'hui vide ne casse pas la série
-        end -= 1
-    s = end
-    while s >= 0 and days[s]["contributionCount"] > 0:
-        s -= 1
-    cur_rng = (days[s + 1]["date"], days[end]["date"]) if end >= 0 and s + 1 <= end else (None, None)
-    return {"first": days[0]["date"] if days else None, "cur": cur_rng, "best": best_rng}
-
-
-def streaks(weeks: list[dict]) -> tuple[int, int]:
-    """(série en cours, plus longue série). Un dernier jour vide ne casse pas la série."""
-    days = [d for wk in weeks for d in wk["contributionDays"]]
+def longest_streak(weeks: list[dict]) -> int:
     best = run = 0
-    for d in days:
-        run = run + 1 if d["contributionCount"] > 0 else 0
-        best = max(best, run)
-    cur = 0
-    for d in reversed(days):
-        if d["contributionCount"] > 0:
-            cur += 1
-        elif cur == 0:
-            continue
-        else:
-            break
-    return cur, best
+    for wk in weeks:
+        for d in wk["contributionDays"]:
+            run = run + 1 if d["contributionCount"] > 0 else 0
+            best = max(best, run)
+    return best
 
 
 def languages(repos: list[dict], top: int = 6) -> list[tuple[str, float]]:
@@ -346,24 +337,17 @@ def languages(repos: list[dict], top: int = 6) -> list[tuple[str, float]]:
     return out
 
 
-def stats(cfg: dict, gh: dict) -> dict:
+def stats(gh: dict) -> dict:
     """Toutes les grandeurs dont les deux styles ont besoin, calculées une fois."""
+    gh = gh["data"]["user"]
     cc = gh["contributionsCollection"]
     cal = cc["contributionCalendar"]
     repos = gh["repositories"]["nodes"]
-    org_stars = sum(p.get("stars", 0) for p in cfg["projects"] if p.get("kind") == "org")
-    cur, best = streaks(cal["weeks"])
+    best = longest_streak(cal["weeks"])
     nlangs = len({e["node"]["name"] for r in repos for e in r["languages"]["edges"]})
     s = dict(commits=cc["totalCommitContributions"] + cc["restrictedContributionsCount"],
-             prs=cc["totalPullRequestContributions"], issues=cc["totalIssueContributions"],
-             reviews=cc["totalPullRequestReviewContributions"],
-             stars=sum(r["stargazerCount"] for r in repos) + org_stars,
-             followers=gh["followers"]["totalCount"], total=cal["totalContributions"],
-             repos=gh["repositories"]["totalCount"], cur=cur, best=best, nlangs=nlangs,
-             langs=languages(repos), updated={r["name"]: r["updatedAt"][:10] for r in repos},
-             weeks=cal["weeks"], ranges=streak_ranges(cal["weeks"]))
-    s["rank"] = rank(s["commits"], s["prs"], s["issues"], s["reviews"], s["stars"], s["followers"])
-    s["score"] = rank_score(s["commits"], s["prs"], s["issues"], s["reviews"], s["stars"], s["followers"])
+             prs=cc["totalPullRequestContributions"], reviews=cc["totalPullRequestReviewContributions"],
+             total=cal["totalContributions"], best=best, nlangs=nlangs, langs=languages(repos))
     s["grades"] = [grade(s[k], th) for _, _, k, th in GRADE_AXES]
     return s
 

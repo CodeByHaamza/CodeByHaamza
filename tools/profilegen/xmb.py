@@ -346,9 +346,7 @@ def trophies(cfg: dict, st: dict, H: float) -> tuple:
 # ---------------------------------------------------------------- 7. projets (données sauvegardées)
 
 TECH = {"Grimoire du Cœur": "github", "Persona_GRUB_Themes": "python", "personadle": "php",
-        "kagami": "mediapipe", "jojo-arena": "python", "p2is-relecture": "javascript",
-        "tecoutes-ca": "react", "ViscoCrowd": "numpy", "five-nights-at-fabron": "openjdk",
-        "Scubanion": "php"}
+        "case-39": "typescript", "My-Config": "threedotjs", "tecoutes-ca": "react", "Scubanion": "php"}
 TILE = ["#ff4d6d", "#4dabff", "#ffb84d", "#7c5cff", "#2fd3a7", "#ff7a3d", "#9aa3ad", "#c86bff"]
 
 
@@ -370,7 +368,7 @@ def projects_head(cfg: dict, H: float) -> tuple:
     return p.layer()
 
 
-def project_row(cfg: dict, st: dict, i: int, pr: dict, H: float) -> tuple:
+def project_row(cfg: dict, i: int, pr: dict, H: float) -> tuple:
     team = pr in cfg["uni"]
     q = Page(H, waves=False, shade=.22)
     R, M = q.R, q.M
@@ -388,7 +386,7 @@ def project_row(cfg: dict, st: dict, i: int, pr: dict, H: float) -> tuple:
     q.b.append(R.text(pr["name"], tx, cy - 9, 17, WH))
     q.b.append(M.text(pr["desc"], tx, cy + 9, 13, WH, attrs=' opacity=".9"'))
     q.b.append(M.text(pr["meta"], tx, cy + 25, 10.5, WH, attrs=' opacity=".6"'))
-    date = st["updated"].get(pr["name"])
+    date = pr.get("pushed")
     right = ("school team-up" if team else "organisation") if not date else "updated " + date.replace("-", "/")
     if pr.get("stars"):
         q.b.append(R.text(f"★ {pr['stars']}", W - 28, cy - 9, 17, WH, anchor="end"))
