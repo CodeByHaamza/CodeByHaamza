@@ -1,34 +1,30 @@
 <!-- Généré par tools/gen_readme.py : modifier data/profile.json ou le générateur, pas ce fichier. -->
 <div align="center">
 
-<img src="assets/gen/hero.svg" width="100%" alt="Every 12 seconds this page switches between two styles: a handheld console menu and a manga chapter. Home menu, category Hamza: CS student · BUT Informatique, 3rd year (work-study · France); Ships a project every two weeks (Docker, tests and a changelog, every time); ROM hacker (French fan translations of PSP-era Megaten); Runs Grimoire du Cœur (the French Persona / SMT / Atlus community).">
+<img src="assets/gen/hero.svg" width="100%" alt="Every 12 seconds this page switches between two styles: a handheld console menu and a manga chapter. Home menu, category Hamza: Full-stack developer · TypeScript (work-study · BUT Informatique, 3rd year · France); Ships a project every two weeks (Docker, tests and a changelog, every time); ROM hacker (French fan translations of PSP-era Megaten); Runs Grimoire du Cœur (the French Persona / SMT / Atlus community).">
 
 <a href="https://codebyhaamza.github.io"><img src="assets/gen/link-portfolio.svg" height="44" alt="portfolio"></a> <a href="https://personadle.net"><img src="assets/gen/link-personadle-net.svg" height="44" alt="personadle.net"></a> <a href="https://discord.com/users/690536004758536192"><img src="assets/gen/link-discord.svg" height="44" alt="discord"></a> <a href="https://steamcommunity.com/profiles/76561199179744533/"><img src="assets/gen/link-steam.svg" height="44" alt="steam"></a> <a href="mailto:hamza.karrouchi.dev@gmail.com"><img src="assets/gen/link-mail.svg" height="44" alt="mail"></a> <a href="https://www.linkedin.com/in/hamza-karrouchi/"><img src="assets/gen/link-linkedin.svg" height="44" alt="linkedin"></a>
 
 </div>
 
-<img src="assets/gen/portal.svg" width="100%" alt="A hand spins a PSP in its palm, a golden spiral turning behind it (the Golden Rotation, phi = 1.618). In manga mode, the hand spins a steel ball instead.">
-
-<img src="assets/gen/setup.svg" width="100%" alt="My setup: my PC and my home server">
+<img src="assets/gen/projects.svg" width="100%" alt="Projects">
+<a href="https://github.com/Grimoire-du-Coeur"><img src="assets/gen/project-grimoire-du-coeur.svg" width="100%" alt="Grimoire du Cœur: French Persona / SMT / Atlus community — I run it"></a>
+<a href="https://github.com/CodeByHaamza/personadle"><img src="assets/gen/project-personadle.svg" width="100%" alt="personadle: daily Persona guessing game, 6 modes"></a>
+<a href="https://github.com/CodeByHaamza/case-39"><img src="assets/gen/project-case-39.svg" width="100%" alt="case-39: film noir detective game, 1934: three cases, six languages"></a>
+<a href="https://github.com/CodeByHaamza/Persona_GRUB_Themes"><img src="assets/gen/project-persona-grub-themes.svg" width="100%" alt="Persona_GRUB_Themes: 80 bootloader themes for Persona fans"></a>
+<a href="https://github.com/CodeByHaamza/My-Config"><img src="assets/gen/project-my-config.svg" width="100%" alt="My-Config: my real PC in 3D, taken apart piece by piece"></a>
+<a href="https://github.com/Shazanny/tecoutes-ca"><img src="assets/gen/project-tecoutes-ca.svg" width="100%" alt="tecoutes-ca: blind test from friends&#x27; real playlists"></a>
+<a href="https://github.com/Scubatana/scubanion"><img src="assets/gen/project-scubanion.svg" width="100%" alt="Scubanion: connected Tamagotchi: steps, BLE &amp; NFC"></a>
 
 <img src="assets/gen/stack.svg" width="100%" alt="Stack: languages: typescript, python, php, javascript, java, c, bash / web: react, next.js, three.js, vite, node, nestjs, pwa / data: mariadb, postgresql, mysql, mongodb, pandas, numpy / infra: docker, compose, github actions, apache, cloudflare, ubuntu / quality: vitest, playwright, pytest, ruff, eslint, prettier / rabbit holes: mediapipe, onnxruntime-web, pygame-ce, psp eboot">
 
 <img src="assets/gen/grades.svg" width="100%" alt="My GitHub year graded from A to E: trophies in console mode, a Stand card 「HELLO WORLD」 in manga mode">
 
-<img src="assets/gen/projects.svg" width="100%" alt="Projects">
-<a href="https://github.com/Grimoire-du-Coeur"><img src="assets/gen/project-grimoire-du-coeur.svg" width="100%" alt="Grimoire du Cœur: French Persona / SMT / Atlus community — I run it"></a>
-<a href="https://github.com/CodeByHaamza/Persona_GRUB_Themes"><img src="assets/gen/project-persona-grub-themes.svg" width="100%" alt="Persona_GRUB_Themes: 70+ bootloader themes for Persona fans"></a>
-<a href="https://github.com/CodeByHaamza/personadle"><img src="assets/gen/project-personadle.svg" width="100%" alt="personadle: daily Persona guessing game, 6 modes"></a>
-<a href="https://github.com/CodeByHaamza/case-39"><img src="assets/gen/project-case-39.svg" width="100%" alt="case-39: film noir detective game, 1934: three cases, six languages"></a>
-<a href="https://github.com/CodeByHaamza/kagami"><img src="assets/gen/project-kagami.svg" width="100%" alt="kagami: anime hand-signs recognised by your webcam"></a>
-<a href="https://github.com/CodeByHaamza/jojo-arena"><img src="assets/gen/project-jojo-arena.svg" width="100%" alt="jojo-arena: 1v1 top-down pixel arena fighter"></a>
-<a href="https://github.com/CodeByHaamza/p2is-relecture"><img src="assets/gen/project-p2is-relecture.svg" width="100%" alt="p2is-relecture: proofreading webapp for the Persona 2 translation"></a>
-<a href="https://github.com/Shazanny/tecoutes-ca"><img src="assets/gen/project-tecoutes-ca.svg" width="100%" alt="tecoutes-ca: blind test from friends&#x27; real playlists"></a>
-<a href="https://github.com/ViscoCrowd/ViscoCrowd-simulation"><img src="assets/gen/project-viscocrowd.svg" width="100%" alt="ViscoCrowd: particle simulation of a panicking pool evacuation"></a>
-<a href="https://github.com/CodeByHaamza/five-nights-at-fabron"><img src="assets/gen/project-five-nights-at-fabron.svg" width="100%" alt="five-nights-at-fabron: point-and-click horror survival game"></a>
-<a href="https://github.com/Scubatana/scubanion"><img src="assets/gen/project-scubanion.svg" width="100%" alt="Scubanion: connected Tamagotchi: steps, BLE &amp; NFC"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/langs-dark.svg"><img src="assets/gen/langs-light.svg" width="100%" alt="Most used languages in my public repos"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/stats-dark.svg"><img src="assets/gen/stats-light.svg" width="100%" alt="My GitHub stats for the last twelve months: rank, totals, streaks and languages"></picture>
+<img src="assets/gen/portal.svg" width="100%" alt="A hand spins a PSP in its palm, a golden spiral turning behind it (the Golden Rotation, phi = 1.618). In manga mode, the hand spins a steel ball instead.">
+
+<img src="assets/gen/setup.svg" width="100%" alt="My setup: my PC and my home server">
 
 <h3 align="center">Favourite games</h3>
 
@@ -59,13 +55,6 @@
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Wonder of U | 8 | 2026-12-19 |
 | [@Tiretinium](https://github.com/Tiretinium) | Born This Way | 8 | 2026-12-15 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Clash | 5 | 2026-12-15 |
-| [@shalee-pnt](https://github.com/shalee-pnt) | Hanged Man | 3 | 2026-12-15 |
-| [@shalee-pnt](https://github.com/shalee-pnt) | Weather Report | 6 | 2026-12-08 |
-| [@shalee-pnt](https://github.com/shalee-pnt) | Doggy Style | 8 | 2026-12-07 |
-| [@CodeByHaamza](https://github.com/CodeByHaamza) | Khnum | 3 | 2026-12-07 |
-| [@CodeByHaamza](https://github.com/CodeByHaamza) | Ebony Devil | 3 | 2026-12-06 |
-| [@CodeByHaamza](https://github.com/CodeByHaamza) | Tomb of the Boom 1 2 3 | 7 | 2026-12-02 |
-| [@shalee-pnt](https://github.com/shalee-pnt) | Stray Cat | 4 | 2026-12-01 |
 <!-- stand-arrow end -->
 
 <!-- anime-favorites start -->
