@@ -6,7 +6,7 @@ portable et un chapitre de manga, qui alternent tout seuls toutes les 12 seconde
     python tools/gen_readme.py --fetch    # rappelle l'API GitHub d'abord
 
 Les transitions passent par la steel ball (voir tools/profilegen/dual.py). Le bas de page
-(stats, calendrier, contributions 3D, animes) garde un look GitHub neutre et ne bascule pas.
+(langages, jeux, animes, snake) garde un look GitHub neutre et ne bascule pas.
 
 Bibliothèque standard uniquement : les polices sont déjà converties en tracés dans
 data/fonts/ (tools/build_fonts.py, à relancer seulement pour changer de police).
@@ -26,8 +26,10 @@ from profilegen.kit import W  # noqa: E402
 def main() -> None:
     cfg = kit.load_cfg()
     if "--fetch" in sys.argv:
-        kit.fetch(os.environ.get("GH_LOGIN", "CodeByHaamza"))
-    st = kit.stats(cfg, kit.load_gh())
+        kit.fetch(cfg, os.environ.get("GH_LOGIN", "CodeByHaamza"))
+    gh = kit.load_gh()
+    st = kit.stats(gh)
+    kit.live_projects(cfg, gh)
     projs = cfg["projects"] + cfg["uni"]
 
     dual.hero("hero.svg", W, 440, "HAMZA", "Home menu and manga chapter title page, switching every 12 seconds.",
@@ -54,9 +56,9 @@ def main() -> None:
     for i, pr in enumerate(projs):
         name = f"project-{kit.slug(pr['name'])}.svg"
         dual.wipe(name, W, 76, pr["name"], f"{pr['desc']} — {pr['meta']}",
-                  xmb.project_row(cfg, st, i, pr, 76), manga.chapter_row(cfg, i, pr, 76))
+                  xmb.project_row(cfg, i, pr, 76), manga.chapter_row(cfg, i, pr, 76))
         rows.append((name, pr["url"], pr["name"]))
-    footer.stats_card(cfg, st)
+    footer.langs_card(st)
 
     arrow.button()
     arrow.build_cards()

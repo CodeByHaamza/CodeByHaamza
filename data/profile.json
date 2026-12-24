@@ -3,7 +3,7 @@
     "handle": "hamza",
     "host": "PC-HAMZA",
     "shell": "pwsh",
-    "tagline": "CS student  ·  ships a project every two weeks  ·  ROM hacker",
+    "tagline": "full-stack TypeScript developer  ·  ships a project every two weeks  ·  ROM hacker",
     "links": [
       {
         "label": "portfolio",
@@ -38,7 +38,7 @@
     ]
   },
   "whoami": [
-    "Third-year CS student (BUT Informatique), work-study, France.",
+    "Full-stack TypeScript developer, work-study, third-year CS student (BUT Informatique), France.",
     "I build small complete things: a daily game, a gesture engine, a",
     "fighting game, and French fan translations of PSP-era Megaten titles.",
     "",
@@ -47,8 +47,8 @@
   ],
   "menu": [
     [
-      "CS student · BUT Informatique, 3rd year",
-      "work-study · France"
+      "Full-stack developer · TypeScript",
+      "work-study · BUT Informatique, 3rd year · France"
     ],
     [
       "Ships a project every two weeks",
@@ -313,23 +313,13 @@
       "name": "Grimoire du Cœur",
       "kind": "org",
       "url": "https://github.com/Grimoire-du-Coeur",
-      "stars": 71,
       "desc": "French Persona / SMT / Atlus community — I run it",
-      "meta": "7 public repos · game + manga translations, tools, portal"
-    },
-    {
-      "name": "Persona_GRUB_Themes",
-      "kind": "repo",
-      "url": "https://github.com/CodeByHaamza/Persona_GRUB_Themes",
-      "stars": 23,
-      "desc": "70+ bootloader themes for Persona fans",
-      "meta": "python · grub2 · P5R, P5X and P3R covered"
+      "meta": "{repos} public repos · game + manga translations, tools, portal"
     },
     {
       "name": "personadle",
       "kind": "repo",
       "url": "https://github.com/CodeByHaamza/personadle",
-      "stars": 6,
       "desc": "daily Persona guessing game, 6 modes",
       "meta": "vanilla js · php · mariadb · docker  →  personadle.net"
     },
@@ -337,58 +327,32 @@
       "name": "case-39",
       "kind": "repo",
       "url": "https://github.com/CodeByHaamza/case-39",
-      "stars": 0,
       "desc": "film noir detective game, 1934: three cases, six languages",
       "meta": "next.js 16 · react 19 · python · neo4j · 2,000+ tests"
     },
     {
-      "name": "kagami",
+      "name": "Persona_GRUB_Themes",
       "kind": "repo",
-      "url": "https://github.com/CodeByHaamza/kagami",
-      "stars": 0,
-      "desc": "anime hand-signs recognised by your webcam",
-      "meta": "typescript strict · mediapipe · 440 tests  →  try it at codebyhaamza.github.io/kagami"
+      "url": "https://github.com/CodeByHaamza/Persona_GRUB_Themes",
+      "desc": "80 bootloader themes for Persona fans",
+      "meta": "python · grub2 · P5R, P5X and P3R covered"
     },
     {
-      "name": "jojo-arena",
+      "name": "My-Config",
       "kind": "repo",
-      "url": "https://github.com/CodeByHaamza/jojo-arena",
-      "stars": 0,
-      "desc": "1v1 top-down pixel arena fighter",
-      "meta": "python · pygame-ce · 959 tests · 94% cov · deterministic 60 fps"
-    },
-    {
-      "name": "p2is-relecture",
-      "kind": "repo",
-      "url": "https://github.com/CodeByHaamza/p2is-relecture",
-      "stars": 2,
-      "desc": "proofreading webapp for the Persona 2 translation",
-      "meta": "vanilla js · static site · Discord-sourced suggestions"
+      "url": "https://github.com/CodeByHaamza/My-Config",
+      "desc": "my real PC in 3D, taken apart piece by piece",
+      "meta": "react 19 · three.js · blender  →  codebyhaamza.github.io/My-Config"
     },
     {
       "name": "tecoutes-ca",
       "kind": "org",
       "url": "https://github.com/Shazanny/tecoutes-ca",
-      "stars": 0,
       "desc": "blind test from friends' real playlists",
       "meta": "next.js 16 · react 19 · typescript strict · deezer"
     }
   ],
   "uni": [
-    {
-      "name": "ViscoCrowd",
-      "kind": "org",
-      "url": "https://github.com/ViscoCrowd/ViscoCrowd-simulation",
-      "desc": "particle simulation of a panicking pool evacuation",
-      "meta": "python · R5.12 modelling · 1 280+ tests · CI"
-    },
-    {
-      "name": "five-nights-at-fabron",
-      "kind": "repo",
-      "url": "https://github.com/CodeByHaamza/five-nights-at-fabron",
-      "desc": "point-and-click horror survival game",
-      "meta": "spring boot 3.2 · jwt · docker · CI/CD · IUT R401"
-    },
     {
       "name": "Scubanion",
       "kind": "org",
